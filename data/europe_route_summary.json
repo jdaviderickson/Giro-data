@@ -1,5 +1,5 @@
 {
-  "archivedAt": "2026-12-02T05:00:50.377Z",
+  "archivedAt": "2026-12-02T06:00:50.656Z",
   "hours": 24,
   "source": "ionosonde-retriever Netlify GIRO route handler",
   "route": "europe",
@@ -15,8 +15,8 @@
     "LAA38",
     "TR169"
   ],
-  "from": "2026-12-01T05:00:50.377Z",
-  "to": "2026-12-02T05:00:50.377Z",
+  "from": "2026-12-01T06:00:50.656Z",
+  "to": "2026-12-02T06:00:50.656Z",
   "characteristics": [
     "foF2",
     "hmF2",
@@ -26,16 +26,16 @@
   ],
   "dmuf_km": 3000,
   "maxAgeMinutes": 120,
-  "recordCount": 2033,
+  "recordCount": 2030,
   "results": [
     {
       "station": "THJ76",
       "count": 152,
-      "latestTime": "2026-12-02T00:45:00.000Z",
-      "ageMinutes": 255.8463,
+      "latestTime": "2026-12-02T01:45:00.000Z",
+      "ageMinutes": 255.85596666666666,
       "stale": true,
       "latestQuality": {
-        "confidenceScore": 70,
+        "confidenceScore": 45,
         "missing": [
           "foE",
           "foEs"
@@ -43,26 +43,55 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-02T00:45:00.000Z",
-        "CS": 70,
-        "foF2": 2.275,
+        "time": "2026-12-02T01:45:00.000Z",
+        "CS": 45,
+        "foF2": 2.175,
         "foF2_QD": "//",
-        "hmF2": 267.9,
+        "hmF2": 307.4,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 7.794,
+        "MUFD": 6.321,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "MHJ45",
       "count": 191,
-      "latestTime": "2026-12-02T04:52:30.000Z",
-      "ageMinutes": 8.344816666666667,
+      "latestTime": "2026-12-02T05:52:30.000Z",
+      "ageMinutes": 8.354366666666667,
       "stale": false,
+      "latestQuality": {
+        "confidenceScore": 65,
+        "missing": [
+          "foE",
+          "foEs"
+        ],
+        "usable": true
+      },
+      "latest": {
+        "time": "2026-12-02T05:52:30.000Z",
+        "CS": 65,
+        "foF2": 3.675,
+        "foF2_QD": "//",
+        "hmF2": 330.1,
+        "hmF2_QD": "//",
+        "foE": null,
+        "foE_QD": "__",
+        "foEs": null,
+        "foEs_QD": "__",
+        "MUFD": 10.822,
+        "MUFD_QD": "//"
+      }
+    },
+    {
+      "station": "FF051",
+      "count": 156,
+      "latestTime": "2026-12-02T01:45:00.000Z",
+      "ageMinutes": 255.84941666666666,
+      "stale": true,
       "latestQuality": {
         "confidenceScore": 80,
         "missing": [
@@ -72,54 +101,25 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-02T04:52:30.000Z",
+        "time": "2026-12-02T01:45:00.000Z",
         "CS": 80,
-        "foF2": 3.775,
+        "foF2": 3.1,
         "foF2_QD": "//",
-        "hmF2": 299.1,
+        "hmF2": 297.3,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 12.083,
-        "MUFD_QD": "//"
-      }
-    },
-    {
-      "station": "FF051",
-      "count": 156,
-      "latestTime": "2026-12-02T00:45:00.000Z",
-      "ageMinutes": 255.84963333333334,
-      "stale": true,
-      "latestQuality": {
-        "confidenceScore": 70,
-        "missing": [
-          "foE",
-          "foEs"
-        ],
-        "usable": true
-      },
-      "latest": {
-        "time": "2026-12-02T00:45:00.000Z",
-        "CS": 70,
-        "foF2": 2.775,
-        "foF2_QD": "//",
-        "hmF2": 329.1,
-        "hmF2_QD": "//",
-        "foE": null,
-        "foE_QD": "__",
-        "foEs": null,
-        "foEs_QD": "__",
-        "MUFD": 8.141,
+        "MUFD": 9.931,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "DB049",
       "count": 287,
-      "latestTime": "2026-12-02T04:55:00.000Z",
-      "ageMinutes": 5.849116666666666,
+      "latestTime": "2026-12-02T05:55:00.000Z",
+      "ageMinutes": 5.853366666666667,
       "stale": false,
       "latestQuality": {
         "confidenceScore": 70,
@@ -130,25 +130,25 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-02T04:55:00.000Z",
+        "time": "2026-12-02T05:55:00.000Z",
         "CS": 70,
-        "foF2": 3.15,
+        "foF2": 3.1,
         "foF2_QD": "//",
-        "hmF2": 278.4,
+        "hmF2": 240.2,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 10.214,
+        "MUFD": 11.037,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "JR055",
       "count": 287,
-      "latestTime": "2026-12-02T04:58:16.000Z",
-      "ageMinutes": 2.58625,
+      "latestTime": "2026-12-02T05:58:16.000Z",
+      "ageMinutes": 2.5826,
       "stale": false,
       "latestQuality": {
         "confidenceScore": 60,
@@ -159,28 +159,28 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-02T04:58:16.000Z",
+        "time": "2026-12-02T05:58:16.000Z",
         "CS": 60,
-        "foF2": 2.5,
+        "foF2": 2.7,
         "foF2_QD": "//",
-        "hmF2": 263.3,
+        "hmF2": 246.2,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 8.208,
+        "MUFD": 9.258,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "PQ052",
       "count": 286,
-      "latestTime": "2026-12-02T04:55:00.000Z",
-      "ageMinutes": 5.853916666666667,
+      "latestTime": "2026-12-02T05:55:00.000Z",
+      "ageMinutes": 5.852266666666667,
       "stale": false,
       "latestQuality": {
-        "confidenceScore": 70,
+        "confidenceScore": 80,
         "missing": [
           "foE",
           "foEs"
@@ -188,57 +188,59 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-02T04:55:00.000Z",
-        "CS": 70,
-        "foF2": 3.05,
+        "time": "2026-12-02T05:55:00.000Z",
+        "CS": 80,
+        "foF2": 3.1,
         "foF2_QD": "//",
-        "hmF2": 253.9,
+        "hmF2": 234,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 10.569,
+        "MUFD": 11.172,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "PA836",
       "count": 158,
-      "latestTime": "2026-12-02T00:52:30.000Z",
-      "ageMinutes": 248.351,
+      "latestTime": "2026-12-02T01:52:30.000Z",
+      "ageMinutes": 248.35058333333333,
       "stale": true,
       "latestQuality": {
         "confidenceScore": 70,
         "missing": [
+          "foF2",
+          "hmF2",
           "foE",
-          "foEs"
+          "MUFD"
         ],
-        "usable": true
+        "usable": false
       },
       "latest": {
-        "time": "2026-12-02T00:52:30.000Z",
+        "time": "2026-12-02T01:52:30.000Z",
         "CS": 70,
-        "foF2": 5.325,
-        "foF2_QD": "//",
-        "hmF2": 228.3,
-        "hmF2_QD": "//",
+        "foF2": null,
+        "foF2_QD": "__",
+        "hmF2": null,
+        "hmF2_QD": "__",
         "foE": null,
         "foE_QD": "__",
-        "foEs": null,
-        "foEs_QD": "__",
-        "MUFD": 19.459,
-        "MUFD_QD": "//"
+        "foEs": 3.63,
+        "foEs_QD": "//",
+        "MUFD": null,
+        "MUFD_QD": "__"
       }
     },
     {
       "station": "LAA38",
-      "count": 152,
-      "latestTime": "2026-12-02T00:45:00.000Z",
-      "ageMinutes": 255.84741666666667,
+      "count": 149,
+      "latestTime": "2026-12-02T01:45:00.000Z",
+      "ageMinutes": 255.8571,
       "stale": true,
       "latestQuality": {
-        "confidenceScore": 85,
+        "confidenceScore": 100,
         "missing": [
           "foE",
           "foEs"
@@ -246,28 +248,28 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-02T00:45:00.000Z",
-        "CS": 85,
-        "foF2": 3.075,
+        "time": "2026-12-02T01:45:00.000Z",
+        "CS": 100,
+        "foF2": 2.875,
         "foF2_QD": "//",
-        "hmF2": 283.7,
+        "hmF2": 308.3,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 10.227,
+        "MUFD": 8.904,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "TR169",
       "count": 364,
-      "latestTime": "2026-12-02T04:56:59.000Z",
-      "ageMinutes": 3.8625,
+      "latestTime": "2026-12-02T05:56:59.000Z",
+      "ageMinutes": 3.87225,
       "stale": false,
       "latestQuality": {
-        "confidenceScore": 90,
+        "confidenceScore": 95,
         "missing": [
           "foE",
           "foEs"
@@ -275,17 +277,17 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-02T04:56:59.000Z",
-        "CS": 90,
-        "foF2": 2.3,
+        "time": "2026-12-02T05:56:59.000Z",
+        "CS": 95,
+        "foF2": 2.15,
         "foF2_QD": "//",
-        "hmF2": 278.9,
+        "hmF2": 281.4,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 7.458,
+        "MUFD": 6.74,
         "MUFD_QD": "//"
       }
     }
