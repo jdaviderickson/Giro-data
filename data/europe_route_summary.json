@@ -1,5 +1,5 @@
 {
-  "archivedAt": "2026-12-07T07:00:53.896Z",
+  "archivedAt": "2026-12-07T09:00:53.774Z",
   "hours": 24,
   "source": "ionosonde-retriever Netlify GIRO route handler",
   "route": "europe",
@@ -15,8 +15,8 @@
     "LAA38",
     "TR169"
   ],
-  "from": "2026-12-06T07:00:53.896Z",
-  "to": "2026-12-07T07:00:53.896Z",
+  "from": "2026-12-06T09:00:53.774Z",
+  "to": "2026-12-07T09:00:53.774Z",
   "characteristics": [
     "foF2",
     "hmF2",
@@ -26,16 +26,16 @@
   ],
   "dmuf_km": 3000,
   "maxAgeMinutes": 120,
-  "recordCount": 1257,
+  "recordCount": 1453,
   "results": [
     {
       "station": "THJ76",
-      "count": 89,
-      "latestTime": "2026-12-07T02:52:30.000Z",
-      "ageMinutes": 248.41196666666667,
+      "count": 93,
+      "latestTime": "2026-12-07T04:52:30.000Z",
+      "ageMinutes": 248.404,
       "stale": true,
       "latestQuality": {
-        "confidenceScore": 70,
+        "confidenceScore": 40,
         "missing": [
           "foE",
           "foEs"
@@ -43,45 +43,25 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-07T02:52:30.000Z",
-        "CS": 70,
-        "foF2": 3.175,
+        "time": "2026-12-07T04:52:30.000Z",
+        "CS": 40,
+        "foF2": 2.65,
         "foF2_QD": "//",
-        "hmF2": 333.3,
+        "hmF2": 296.6,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 9.16,
+        "MUFD": 8.352,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "MHJ45",
-      "count": 0,
-      "latestTime": null,
-      "ageMinutes": null,
-      "stale": true,
-      "latestQuality": null,
-      "latest": null,
-      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
-    },
-    {
-      "station": "FF051",
-      "count": 0,
-      "latestTime": null,
-      "ageMinutes": null,
-      "stale": true,
-      "latestQuality": null,
-      "latest": null,
-      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
-    },
-    {
-      "station": "DB049",
-      "count": 287,
-      "latestTime": "2026-12-07T06:55:00.000Z",
-      "ageMinutes": 5.906616666666666,
+      "count": 189,
+      "latestTime": "2026-12-07T08:52:30.000Z",
+      "ageMinutes": 8.4058,
       "stale": false,
       "latestQuality": {
         "confidenceScore": 70,
@@ -92,26 +72,26 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-07T06:55:00.000Z",
+        "time": "2026-12-07T08:52:30.000Z",
         "CS": 70,
-        "foF2": 3.6,
+        "foF2": 2.5,
         "foF2_QD": "//",
-        "hmF2": 267,
+        "hmF2": 350,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 11.856,
+        "MUFD": 7.015,
         "MUFD_QD": "//"
       }
     },
     {
-      "station": "JR055",
-      "count": 285,
-      "latestTime": "2026-12-07T06:58:16.000Z",
-      "ageMinutes": 2.6416333333333335,
-      "stale": false,
+      "station": "FF051",
+      "count": 156,
+      "latestTime": "2026-12-07T04:52:30.000Z",
+      "ageMinutes": 248.4075,
+      "stale": true,
       "latestQuality": {
         "confidenceScore": 70,
         "missing": [
@@ -121,26 +101,100 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-07T06:58:16.000Z",
+        "time": "2026-12-07T04:52:30.000Z",
         "CS": 70,
-        "foF2": 4.25,
+        "foF2": 3.525,
         "foF2_QD": "//",
-        "hmF2": 245.9,
+        "hmF2": 288.5,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 14.222,
+        "MUFD": 11.513,
+        "MUFD_QD": "//"
+      }
+    },
+    {
+      "station": "DB049",
+      "count": 0,
+      "latestTime": null,
+      "ageMinutes": null,
+      "stale": true,
+      "latestQuality": null,
+      "latest": null,
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "station": "JR055",
+      "count": 285,
+      "latestTime": "2026-12-07T08:58:16.000Z",
+      "ageMinutes": 2.640433333333333,
+      "stale": false,
+      "latestQuality": {
+        "confidenceScore": 90,
+        "missing": [],
+        "usable": true
+      },
+      "latest": {
+        "time": "2026-12-07T08:58:16.000Z",
+        "CS": 90,
+        "foF2": 8.025,
+        "foF2_QD": "//",
+        "hmF2": 216.3,
+        "hmF2_QD": "//",
+        "foE": 2.21,
+        "foE_QD": "//",
+        "foEs": 2,
+        "foEs_QD": "//",
+        "MUFD": 28.778,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "PQ052",
       "count": 287,
-      "latestTime": "2026-12-07T06:55:00.000Z",
-      "ageMinutes": 5.9104,
+      "latestTime": "2026-12-07T08:55:00.000Z",
+      "ageMinutes": 5.909283333333334,
       "stale": false,
+      "latestQuality": {
+        "confidenceScore": 0,
+        "missing": [
+          "hmF2"
+        ],
+        "usable": false
+      },
+      "latest": {
+        "time": "2026-12-07T08:55:00.000Z",
+        "CS": 0,
+        "foF2": 9.05,
+        "foF2_QD": "//",
+        "hmF2": null,
+        "hmF2_QD": "__",
+        "foE": 2.25,
+        "foE_QD": "//",
+        "foEs": 2.2,
+        "foEs_QD": "//",
+        "MUFD": 32.113,
+        "MUFD_QD": "//"
+      }
+    },
+    {
+      "station": "PA836",
+      "count": 0,
+      "latestTime": null,
+      "ageMinutes": null,
+      "stale": true,
+      "latestQuality": null,
+      "latest": null,
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "station": "LAA38",
+      "count": 150,
+      "latestTime": "2026-12-07T04:37:30.000Z",
+      "ageMinutes": 263.40975,
+      "stale": true,
       "latestQuality": {
         "confidenceScore": 80,
         "missing": [
@@ -150,48 +204,28 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-07T06:55:00.000Z",
+        "time": "2026-12-07T04:37:30.000Z",
         "CS": 80,
-        "foF2": 5.35,
+        "foF2": 3.45,
         "foF2_QD": "//",
-        "hmF2": 235,
+        "hmF2": 321.6,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 18.875,
+        "MUFD": 10.298,
         "MUFD_QD": "//"
       }
     },
     {
-      "station": "PA836",
-      "count": 0,
-      "latestTime": null,
-      "ageMinutes": null,
-      "stale": true,
-      "latestQuality": null,
-      "latest": null,
-      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
-    },
-    {
-      "station": "LAA38",
-      "count": 0,
-      "latestTime": null,
-      "ageMinutes": null,
-      "stale": true,
-      "latestQuality": null,
-      "latest": null,
-      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
-    },
-    {
       "station": "TR169",
-      "count": 309,
-      "latestTime": "2026-12-07T05:22:30.000Z",
-      "ageMinutes": 98.412,
+      "count": 293,
+      "latestTime": "2026-12-07T08:56:59.000Z",
+      "ageMinutes": 3.9212833333333332,
       "stale": false,
       "latestQuality": {
-        "confidenceScore": 65,
+        "confidenceScore": 70,
         "missing": [
           "foE",
           "foEs"
@@ -199,36 +233,28 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-07T05:22:30.000Z",
-        "CS": 65,
-        "foF2": 2.45,
+        "time": "2026-12-07T08:56:59.000Z",
+        "CS": 70,
+        "foF2": 4.3,
         "foF2_QD": "//",
-        "hmF2": 293.2,
+        "hmF2": 251.9,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 7.723,
+        "MUFD": 14.395,
         "MUFD_QD": "//"
       }
     }
   ],
   "errors": [
     {
-      "station": "MHJ45",
-      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
-    },
-    {
-      "station": "FF051",
+      "station": "DB049",
       "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
       "station": "PA836",
-      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
-    },
-    {
-      "station": "LAA38",
       "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     }
   ]
