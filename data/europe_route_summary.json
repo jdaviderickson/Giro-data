@@ -1,5 +1,5 @@
 {
-  "archivedAt": "2026-12-09T17:01:00.673Z",
+  "archivedAt": "2026-12-09T18:01:00.840Z",
   "hours": 24,
   "source": "ionosonde-retriever Netlify GIRO route handler",
   "route": "europe",
@@ -15,8 +15,8 @@
     "LAA38",
     "TR169"
   ],
-  "from": "2026-12-08T17:01:00.673Z",
-  "to": "2026-12-09T17:01:00.673Z",
+  "from": "2026-12-08T18:01:00.840Z",
+  "to": "2026-12-09T18:01:00.840Z",
   "characteristics": [
     "foF2",
     "hmF2",
@@ -26,7 +26,7 @@
   ],
   "dmuf_km": 3000,
   "maxAgeMinutes": 120,
-  "recordCount": 595,
+  "recordCount": 152,
   "results": [
     {
       "station": "THJ76",
@@ -50,58 +50,23 @@
     },
     {
       "station": "FF051",
-      "count": 156,
-      "latestTime": "2026-12-09T12:52:30.000Z",
-      "ageMinutes": 248.52368333333334,
+      "count": 0,
+      "latestTime": null,
+      "ageMinutes": null,
       "stale": true,
-      "latestQuality": {
-        "confidenceScore": 90,
-        "missing": [],
-        "usable": true
-      },
-      "latest": {
-        "time": "2026-12-09T12:52:30.000Z",
-        "CS": 90,
-        "foF2": 6.913,
-        "foF2_QD": "//",
-        "hmF2": 211.9,
-        "hmF2_QD": "//",
-        "foE": 2.58,
-        "foE_QD": "//",
-        "foEs": 2.78,
-        "foEs_QD": "//",
-        "MUFD": 25.437,
-        "MUFD_QD": "//"
-      }
+      "latestQuality": null,
+      "latest": null,
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
       "station": "DB049",
-      "count": 287,
-      "latestTime": "2026-12-09T16:55:00.000Z",
-      "ageMinutes": 6.0254666666666665,
-      "stale": false,
-      "latestQuality": {
-        "confidenceScore": 70,
-        "missing": [
-          "foE",
-          "foEs"
-        ],
-        "usable": true
-      },
-      "latest": {
-        "time": "2026-12-09T16:55:00.000Z",
-        "CS": 70,
-        "foF2": 3.3,
-        "foF2_QD": "//",
-        "hmF2": 215.3,
-        "hmF2_QD": "//",
-        "foE": null,
-        "foE_QD": "__",
-        "foEs": null,
-        "foEs_QD": "__",
-        "MUFD": 12.493,
-        "MUFD_QD": "//"
-      }
+      "count": 0,
+      "latestTime": null,
+      "ageMinutes": null,
+      "stale": true,
+      "latestQuality": null,
+      "latest": null,
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
       "station": "JR055",
@@ -136,29 +101,26 @@
     {
       "station": "LAA38",
       "count": 152,
-      "latestTime": "2026-12-09T12:37:30.000Z",
-      "ageMinutes": 263.52253333333334,
+      "latestTime": "2026-12-09T13:37:30.000Z",
+      "ageMinutes": 263.5185666666667,
       "stale": true,
       "latestQuality": {
-        "confidenceScore": 90,
-        "missing": [
-          "foE",
-          "foEs"
-        ],
+        "confidenceScore": 70,
+        "missing": [],
         "usable": true
       },
       "latest": {
-        "time": "2026-12-09T12:37:30.000Z",
-        "CS": 90,
-        "foF2": 7.7,
+        "time": "2026-12-09T13:37:30.000Z",
+        "CS": 70,
+        "foF2": 7.75,
         "foF2_QD": "//",
-        "hmF2": 240.2,
+        "hmF2": 236.2,
         "hmF2_QD": "//",
-        "foE": null,
-        "foE_QD": "__",
-        "foEs": null,
-        "foEs_QD": "__",
-        "MUFD": 25.627,
+        "foE": 2.9,
+        "foE_QD": "//",
+        "foEs": 3.08,
+        "foEs_QD": "//",
+        "MUFD": 26.651,
         "MUFD_QD": "//"
       }
     },
@@ -180,6 +142,14 @@
     },
     {
       "station": "MHJ45",
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "station": "FF051",
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "station": "DB049",
       "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
