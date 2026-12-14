@@ -1,5 +1,5 @@
 {
-  "archivedAt": "2026-12-14T11:01:02.048Z",
+  "archivedAt": "2026-12-14T12:01:03.151Z",
   "hours": 24,
   "source": "ionosonde-retriever Netlify GIRO route handler",
   "route": "europe",
@@ -15,8 +15,8 @@
     "LAA38",
     "TR169"
   ],
-  "from": "2026-12-13T11:01:02.048Z",
-  "to": "2026-12-14T11:01:02.048Z",
+  "from": "2026-12-13T12:01:03.151Z",
+  "to": "2026-12-14T12:01:03.151Z",
   "characteristics": [
     "foF2",
     "hmF2",
@@ -26,7 +26,7 @@
   ],
   "dmuf_km": 3000,
   "maxAgeMinutes": 120,
-  "recordCount": 1413,
+  "recordCount": 620,
   "results": [
     {
       "station": "THJ76",
@@ -41,8 +41,8 @@
     {
       "station": "MHJ45",
       "count": 179,
-      "latestTime": "2026-12-14T10:52:30.000Z",
-      "ageMinutes": 8.541283333333332,
+      "latestTime": "2026-12-14T11:52:30.000Z",
+      "ageMinutes": 8.56085,
       "stale": false,
       "latestQuality": {
         "confidenceScore": 70,
@@ -53,48 +53,29 @@
         "usable": true
       },
       "latest": {
-        "time": "2026-12-14T10:52:30.000Z",
+        "time": "2026-12-14T11:52:30.000Z",
         "CS": 70,
-        "foF2": 2.85,
+        "foF2": 3.75,
         "foF2_QD": "//",
-        "hmF2": 288.2,
+        "hmF2": 252.3,
         "hmF2_QD": "//",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 9.274,
+        "MUFD": 12.74,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "FF051",
-      "count": 157,
-      "latestTime": "2026-12-14T06:52:30.000Z",
-      "ageMinutes": 248.54181666666668,
+      "count": 0,
+      "latestTime": null,
+      "ageMinutes": null,
       "stale": true,
-      "latestQuality": {
-        "confidenceScore": 70,
-        "missing": [
-          "foE",
-          "foEs"
-        ],
-        "usable": true
-      },
-      "latest": {
-        "time": "2026-12-14T06:52:30.000Z",
-        "CS": 70,
-        "foF2": 2.9,
-        "foF2_QD": "//",
-        "hmF2": 290.3,
-        "hmF2_QD": "//",
-        "foE": null,
-        "foE_QD": "__",
-        "foEs": null,
-        "foEs_QD": "__",
-        "MUFD": 9.223,
-        "MUFD_QD": "//"
-      }
+      "latestQuality": null,
+      "latest": null,
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
       "station": "DB049",
@@ -109,56 +90,40 @@
     {
       "station": "JR055",
       "count": 287,
-      "latestTime": "2026-12-14T10:58:16.000Z",
-      "ageMinutes": 2.7770166666666665,
+      "latestTime": "2026-12-14T11:58:16.000Z",
+      "ageMinutes": 2.79555,
       "stale": false,
       "latestQuality": {
-        "confidenceScore": 95,
-        "missing": [],
-        "usable": true
-      },
-      "latest": {
-        "time": "2026-12-14T10:58:16.000Z",
-        "CS": 95,
-        "foF2": 7.325,
-        "foF2_QD": "//",
-        "hmF2": 212.3,
-        "hmF2_QD": "//",
-        "foE": 2.36,
-        "foE_QD": "//",
-        "foEs": 2.3,
-        "foEs_QD": "//",
-        "MUFD": 27.744,
-        "MUFD_QD": "//"
-      }
-    },
-    {
-      "station": "PQ052",
-      "count": 286,
-      "latestTime": "2026-12-14T10:55:00.000Z",
-      "ageMinutes": 6.04025,
-      "stale": false,
-      "latestQuality": {
-        "confidenceScore": 100,
+        "confidenceScore": 90,
         "missing": [
           "foEs"
         ],
         "usable": true
       },
       "latest": {
-        "time": "2026-12-14T10:55:00.000Z",
-        "CS": 100,
-        "foF2": 6.925,
+        "time": "2026-12-14T11:58:16.000Z",
+        "CS": 90,
+        "foF2": 7.55,
         "foF2_QD": "//",
-        "hmF2": 242.3,
+        "hmF2": 233.1,
         "hmF2_QD": "//",
-        "foE": 2.55,
+        "foE": 2.21,
         "foE_QD": "//",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 23.545,
+        "MUFD": 26.526,
         "MUFD_QD": "//"
       }
+    },
+    {
+      "station": "PQ052",
+      "count": 0,
+      "latestTime": null,
+      "ageMinutes": null,
+      "stale": true,
+      "latestQuality": null,
+      "latest": null,
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
       "station": "PA836",
@@ -172,61 +137,43 @@
     },
     {
       "station": "LAA38",
-      "count": 155,
-      "latestTime": "2026-12-14T06:37:30.000Z",
-      "ageMinutes": 263.5384833333333,
+      "count": 154,
+      "latestTime": "2026-12-14T07:30:00.000Z",
+      "ageMinutes": 271.0625333333333,
       "stale": true,
       "latestQuality": {
-        "confidenceScore": 80,
+        "confidenceScore": 0,
         "missing": [
+          "hmF2",
           "foE",
           "foEs"
         ],
-        "usable": true
+        "usable": false
       },
       "latest": {
-        "time": "2026-12-14T06:37:30.000Z",
-        "CS": 80,
-        "foF2": 3.975,
+        "time": "2026-12-14T07:30:00.000Z",
+        "CS": 0,
+        "foF2": 3.55,
         "foF2_QD": "//",
-        "hmF2": 264.8,
-        "hmF2_QD": "//",
+        "hmF2": null,
+        "hmF2_QD": "__",
         "foE": null,
         "foE_QD": "__",
         "foEs": null,
         "foEs_QD": "__",
-        "MUFD": 13.72,
+        "MUFD": 12.095,
         "MUFD_QD": "//"
       }
     },
     {
       "station": "TR169",
-      "count": 349,
-      "latestTime": "2026-12-14T10:56:59.000Z",
-      "ageMinutes": 4.061416666666666,
-      "stale": false,
-      "latestQuality": {
-        "confidenceScore": 40,
-        "missing": [
-          "foE",
-          "foEs"
-        ],
-        "usable": true
-      },
-      "latest": {
-        "time": "2026-12-14T10:56:59.000Z",
-        "CS": 40,
-        "foF2": 4.9,
-        "foF2_QD": "//",
-        "hmF2": 237.2,
-        "hmF2_QD": "//",
-        "foE": null,
-        "foE_QD": "__",
-        "foEs": null,
-        "foEs_QD": "__",
-        "MUFD": 17.851,
-        "MUFD_QD": "//"
-      }
+      "count": 0,
+      "latestTime": null,
+      "ageMinutes": null,
+      "stale": true,
+      "latestQuality": null,
+      "latest": null,
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     }
   ],
   "errors": [
@@ -235,11 +182,23 @@
       "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
+      "station": "FF051",
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
       "station": "DB049",
       "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     },
     {
+      "station": "PQ052",
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
       "station": "PA836",
+      "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "station": "TR169",
       "error": "GIRO returned 429: <html>\r\n<head><title>429 Too Many Requests</title></head>\r\n<body>\r\n<center><h1>429 Too Many Requests</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
     }
   ]
